@@ -9,11 +9,7 @@
 
 ------------------------------------------
 1: Low   
-
 2: Medium-Low   
-
 3: Medium   
-
 4: Medium-High   
-
 5: High   
