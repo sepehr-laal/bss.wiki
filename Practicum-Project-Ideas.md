@@ -4,6 +4,6 @@ An alarm clock that plays an MP3 file at a time set by the user.  The inputs req
 
 
 
-2. 
+2. Bag Snatching Alarm
 
 An alarm circuit to alert the user when their bags get snatched. The circuit is kept in the bag or suitcase. the circuit sounds a loud alarm if someone attempts to snatch the bag or suitcase. standby mode, the circuit is locked by a plug and socket arrangement. When the burglar tries to snatch the bag, the plug detaches from the unit’s socket and activates the alarm.
