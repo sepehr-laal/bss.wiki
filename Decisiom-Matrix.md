@@ -1,4 +1,4 @@
-1. |//////////////////| MP3 Alarm Clock | Bag Snatching Alarm | Madlin project | Sepehr project |
+|//////////////////| MP3 Alarm Clock | Bag Snatching Alarm | Madlin project | Sepehr project |
 | :---------------:|:---------------:|:-------------------:|:--------------:|:--------------:|
 | Time Consumption |        4        |          2          |                |                |
 | Difficulty       |        4        |          2          |                |                |
