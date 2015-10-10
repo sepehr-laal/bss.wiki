@@ -8,12 +8,12 @@
 
 
 ------------------------------------------
-1: Low  
+1: Low   
 
-2: Medium-Low  
+2: Medium-Low   
 
-3: Medium  
+3: Medium   
 
-4: Medium-High  
+4: Medium-High   
 
-5: High
+5: High   
