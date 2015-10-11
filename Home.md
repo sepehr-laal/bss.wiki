@@ -1,1 +1,1 @@
-Welcome to the bss wiki!
+![](http://4.bp.blogspot.com/-LtJ5Slb0FZE/Ul6Cc3XsMRI/AAAAAAAAB4g/RdcDUrdFywc/s1600/VKITH73R.png)
