@@ -1,1 +1,7 @@
-![](http://4.bp.blogspot.com/-LtJ5Slb0FZE/Ul6Cc3XsMRI/AAAAAAAAB4g/RdcDUrdFywc/s1600/VKITH73R.png)
+#Welcome to BSS wiki!
+
+This is what we tried to solve in this project:
+
+![enter image description here](https://github.com/sepehr-laal/bss/blob/master/bss.gif)
+
+Here you will find various information about the project including but not limited to project's documentation.
