@@ -1,10 +1,10 @@
-|//////////////////| MP3 Alarm Clock | Bag Snatching Alarm | Madlin project | Sepehr project |
+|//////////////////| MP3 Alarm Clock | Bag Snatching Alarm | Audio Spectrogram LED Display | Sepehr project |
 | :---------------:|:---------------:|:-------------------:|:--------------:|:--------------:|
-| Time Consumption |        4        |          2          |                |                |
-| Difficulty       |        4        |          2          |                |                |
-| Expenses         |        3        |          2          |                |                |
-| Meaning          |        3        |          4          |                |                |
-| Score            |       14        |         10          |                |                |
+| Time Consumption |        4        |          2          |       4         |                |
+| Difficulty       |        4        |          2          |       3         |                |
+| Expenses         |        3        |          2          |       2         |                |
+| Meaning          |        3        |          4          |       2        |                |
+| Score            |       14        |         10          |       11         |                |
 
 
 ------------------------------------------
