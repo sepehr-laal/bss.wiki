@@ -2,21 +2,19 @@
 
 ##Background
 
-Almost all modern cars come with a handful sensor within their side mirrors which alerts the driver when another object is in the car’s blind spot section. However, not all drivers own the highest-end model of their car and the presence of this sensor has proven to be extremely helpful to driver’s sight and his/her awareness about his/her surroundings.
+Almost all modern cars come with a handful of sensors within their side mirrors which alert the driver when another object is in their car’s blind spot section. The presence of this sensor has proven to be extremely helpful to driver’s sight and awareness of their surroundings. However, not all drivers own the latest and greatest model of their car, but should still have access to use the technology. 
 
 ##Objectives
 
-The main objective in this is to create a low-budget blind spot sensor which is fully functional and can be easily made by non-technical people. The term is usually referred to as a “DIY” electronic project. In short, the final product must alert the driver when an object is in certain range of car’s blind-spot visually.
+The main objective is to create a low-budget blind spot sensor which is fully functional and can be used with any car. In short, the final product must visually alert the driver when an object is within a certain range of car’s blind-spot.
 
 ##Scope
 
 Current scope of the project is outlined below:
 
- - The product must be compact and easily install-able on existing vehicles without hassle.
+ - The product must be durable, compact and easily install-able on existing vehicles without hassle.
  - The product should be
    self-operable, meaning that its power supply should be a battery.
- - The reproduction process of the product must be doable without technical
-   knowledge.
  - The final sensor must be operable in a moving vehicle.
 
  
