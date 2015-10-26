@@ -1,0 +1,44 @@
+#Blind Spot Sensor (PRD)
+_By: Raghad Boulos; Madlin Roches; Sepehr laal; Travis Pow_
+
+_Oct. 10 2015_
+
+_Rev. 0.1_
+
+
+
+## Revision History:
+
+|  Version  |             Summary	                                       |      Date	 |    By   |
+|:---------:|:----------------------------------------------------------------:|:---------------:|:-------:|
+|    0.1    |  The start of the document to include all project requirements   |    10/25/2015   | Raghad  |     
+|    0.2    |                                                                  |                 |         |
+|    0.3    |                                                                  |                 |         |
+|    0.4    |                                                                  |                 |         |
+|    0.5    |                                                                  |                 |         |			
+			
+			
+
+
+### INTRODUCTION
+Almost all modern cars come with a handful of sensors within their side mirrors which alert the driver when another object is in their car’s blind spot section. The presence of this sensor has proven to be extremely helpful to driver’s sight and awareness of their surroundings. However, not all drivers own the latest and greatest model of their car, but should still have access to use the technology.
+
+### Product Objective
+The main objective is to create a low-budget blind spot sensor which is fully functional and can be used with any car. The final product must visually alert the driver when a moving object is within the car’s blind-spot.
+
+### Purpose
+The purpose of this project is to enhance road safety. 
+
+
+
+### Requirements and Specifications 
+
+| Marketing Requirements | Engineering Requirements | Justification |
+|:----------------------:|:------------------------:|:-------------:|
+| The product should be self-operable| Must be connected to the car's signal light controller | Ensuring it is only activated when the user intends to turn | 
+| No maintenance needed | Must be connected to the car's battery | Ensure no powering  or any other maintenance needed |
+| Climate proof (high/low temps, rain) | The sensor must operate between -40 C to +85 C | Temp. rangemust satisfy industrial range to ensure the proper operation at extreme weather temperature|
+| Detect object in blind spot within a 5th of a second | Sensor (insert name) will be used | The indicated sensor sends signals every 48 ms |
+| Alert the user | Use of an LED | An LED is used to not overly distract the user|
+| Product should attach to vehicles side mirrors | Device size is within (insert size) | (insert why we picked the indicated size) |
+| Low cost | the product price will be at least $150 | (include all parts' prices) |
