@@ -41,4 +41,4 @@ The purpose of this project is to enhance road safety.
 | Detect object in blind spot within a 5th of a second | Sensor (insert name) will be used | The indicated sensor sends signals every 48 ms |
 | Alert the user | Use of an LED | An LED is used to not overly distract the user|
 | Product should attach to vehicles side mirrors | Device size is within (insert size) | (insert why we picked the indicated size) |
-| Low cost | the product price will be at least $150 | (include all parts' prices) |
+| Low cost | the product price will be at least ~ $55 | AVR  $2.48;   AVR Programmer  $19.95;   Ultrasonic Range Finder   $29.95 |
