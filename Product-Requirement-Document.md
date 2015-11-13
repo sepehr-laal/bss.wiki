@@ -41,5 +41,5 @@ The purpose of this project is to enhance road safety.
 | Detect objects in blind spot within a 5th of a second | Sensor MaxBotics will be used | The indicated sensor sends signals every 48 ms |
 | Alert the user | Use of an LED | An LED is used to not overly distract the user|
 | Product should be attached to the side view mirror | the device must be small enough to fit inside of the mirror's housing | 1) Providing he product extra protection from rain 2) placing it inside of the mirror wil ease the connection process  to the battery and the signal controller of the car |
-| Low cost | the product price will be at most $150 | AVR  $2.48;   AVR Programmer  $19.95;   Ultrasonic Range Finder  ~$85 |
-| product must be capable of detecting any object in the car's blind spot
+| Low cost | The product price will be at most $150 | AVR  $2.48;   AVR Programmer  $19.95;   Ultrasonic Range Finder  ~$85 |
+| product must be capable of detecting objects in the car's blind spot | The sensor will detect object 1) ## m above the ground. 2) ## degrees from the driver's door | 
