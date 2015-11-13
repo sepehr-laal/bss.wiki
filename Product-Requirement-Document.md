@@ -40,5 +40,6 @@ The purpose of this project is to enhance road safety.
 | Climate proof (high/low temps, rain) | The sensor must operate between -40 C to +85 C | Temp. range must satisfy industrial range to ensure the proper operation at extreme weather temperature|
 | Detect objects in blind spot within a 5th of a second | Sensor MaxBotics will be used | The indicated sensor sends signals every 48 ms |
 | Alert the user | Use of an LED | An LED is used to not overly distract the user|
-| Product should attach to vehicles side mirrors | Device size is within (insert size TBD) | (insert why we picked the indicated size TBD) |
-| Low cost | the product price will be at most $200 | AVR  $2.48;   AVR Programmer  $19.95;   Ultrasonic Range Finder   $29.95 |
+| Product should be attached to the side view mirror | the device must be small enough to fit inside of the mirror's housing | 1) Providing he product extra protection from rain 2) placing it inside of the mirror wil ease the connection process  to the battery and the signal controller of the car |
+| Low cost | the product price will be at most $150 | AVR  $2.48;   AVR Programmer  $19.95;   Ultrasonic Range Finder  ~$85 |
+| product must be capable of detecting any object in the car's blind spot
