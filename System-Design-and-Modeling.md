@@ -1,1 +1,1 @@
-[System Block Diagrams] (https://github.com/sepehr-laal/bss/tree/master/System%20Block%20Diagrams)
+[System Block Diagrams] (https://github.com/sepehr-laal/bss/tree/master/System%20Design%20and%20Modeling)
