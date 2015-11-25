@@ -36,8 +36,8 @@ The purpose of this project is to enhance road safety.
 |      Marketing Requirements       |      Engineering Requirements     |      Justification       |
 |:---------------------------------:|:---------------------------------:|:------------------------:|
 | The product should be self-operable| Must be connected to the car's turn signal controller (simulated with a button switch) | Ensuring it is only activated when the user intends to turn | 
-| No maintenance needed | Must be connected to the car's battery (simulated with a 5 or 12 Volt power supply)| Ensure no powering  or any other maintenance needed |
-| Climate proof (high/low temps, rain) | The sensor must operate between -40 C to +85 C | Temp. range must satisfy industrial range to ensure the proper operation at extreme weather temperature|
+| No maintenance needed | Must be connected to the car's battery (simulated with a 5 or 9 Volt power supply)| Ensure no powering  or any other maintenance needed |
+| Climate proof (high/low temps, rain) | The sensor must operate between -40 C to +85 C and water proof | Temp. range must satisfy industrial range to ensure the proper operation at extreme weather temperature|
 | Detect objects in blind spot within a 5th of a second | Sensor MaxBotics will be used | The indicated sensor sends signals every 48 ms |
 | Alert the user | Use of an LED | An LED is used to not overly distract the user|
 | Product should be attached to the side view mirror | the device must be small enough to fit inside of the mirror's housing | 1) Providing he product extra protection from rain 2) placing it inside of the mirror wil ease the connection process  to the battery and the signal controller of the car |
