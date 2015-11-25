@@ -1,9 +1,9 @@
 #Blind Spot Sensor (PRD)
 _By: Raghad Boulos; Madeleine Roche; Sepehr laal; Travis Pow_
 
-_Oct. 10 2015_
+_Oct. 24 2015_
 
-_Rev. 0.1_
+_Rev. 0.2_
 
 
 
