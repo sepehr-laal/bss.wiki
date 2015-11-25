@@ -41,3 +41,4 @@ The purpose of this project is to enhance road safety.
 | Low cost | The product price will be at most $150 | AVR  $2.48;   AVR Programmer  $19.95;   Ultrasonic Range Finder  ~$85 |
 | product must be capable of detecting objects in the car's blind spot | The sensor will detect objects at least 7 feet away from the side mirror, no cap for maximum range | Ensuring that any object is detectable regardless of its size (car, bike, person, etc.) |
 Approximate size | w1" x h1.5" x d1" (board only) | Based on the measurements off of various data sheets |
+| minimal PCB size | 2 layered PCB that utilizes surface components on both sides to minimize board area and keep it within a board size of 1"x2" | Board contains minimum amount of components that should be able to fit on a PCB within the dimensions of 1"x2"|
