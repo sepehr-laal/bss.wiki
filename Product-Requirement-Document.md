@@ -43,3 +43,4 @@ The purpose of this project is to enhance road safety.
 | Product should be attached to the side view mirror | the device must be small enough to fit inside of the mirror's housing | 1) Providing he product extra protection from rain 2) placing it inside of the mirror wil ease the connection process  to the battery and the signal controller of the car |
 | Low cost | The product price will be at most $150 | AVR  $2.48;   AVR Programmer  $19.95;   Ultrasonic Range Finder  ~$85 |
 | product must be capable of detecting objects in the car's blind spot | The sensor will detect objects at least 7 feet away from the side mirror, no cap for maximum range | Ensuring that any object is detectable regardless of its size (car, bike, person, etc.) |
+Approximate size | w1" x h1.5" x d1" | Based on the measurements off of various data sheets |
