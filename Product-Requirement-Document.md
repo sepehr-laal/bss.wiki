@@ -21,7 +21,7 @@ _Rev. 0.2_
 Almost all modern cars come with a handful of sensors within their side mirrors which alert the driver when another object is in their car’s blind spot section. The presence of this sensor has proven to be extremely helpful to driver’s sight and awareness of their surroundings. However, not all drivers own the latest and greatest model of their car, but should still have access to use the technology.
 
 ### Product Objective
-The main objective is to create a low-budget blind spot sensor which is fully functional and can be used with any car. The final product must visually alert the driver when a moving object is within the car’s blind-spot.
+The main objective is to create a low-budget blind spot sensor which is fully functional and can be used with any car. The final product must visually alert the driver when a moving object is within the car’s blind-spot. 
 
 ### Purpose
 The purpose of this project is to enhance road safety. 
