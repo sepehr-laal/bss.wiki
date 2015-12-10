@@ -9,12 +9,13 @@ _Rev. 0.2_
 
 ## Revision History:
 
-|  Version  |             Summary	                                       |      Date	 |    By   |
-|:---------:|:----------------------------------------------------------------:|:---------------:|:-------:|
-|    0.1    |  The start of the document to include all project requirements   |    10/25/2015   | Raghad  |     
-|    0.2    |  Fixed missing information about dimension and range data        |    11/24/2015   | Sepehr  |			
-|    0.3    |  Modified document to include PCB information		       |    11/24/2015   | Travis  |	
-|    0.4    |  Modified document for updated product cost and object detection size| 11/30/2015  | Madeleine |			
+| Version | Summary | Date | By |
+|:-------:|:-------:|:----:|:--:|
+| 0.1 | The start of the document to include all project requirements | 10/25/2015 | Raghad |     
+| 0.2 | Fixed missing information about dimension and range data | 11/24/2015 | Sepehr |			
+| 0.3 | Modified document to include PCB information | 11/24/2015 | Travis |	
+| 0.4 | Modified document for updated product cost and object detection size | 11/30/2015 | Madeleine |
+| 0.5 | Modified document to include market cost and size requirements | 12/01/2015 | Raghad |		
 
 
 ### INTRODUCTION
