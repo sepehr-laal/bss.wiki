@@ -1,1 +1,2 @@
-* [Test Plan](https://github.com/sepehr-laal/bss/raw/final_presentation/Presentation/BSD%20Presentation.pdf)
+* [Test Plan](https://github.com/sepehr-laal/bss/raw/test_documents/Test%20Documents/Test%20Plan.docx)
+* [Test Cases](https://github.com/sepehr-laal/bss/raw/test_documents/Test%20Documents/Test%20Cases.docx)
